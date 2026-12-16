@@ -12,6 +12,7 @@ Upgrades:
 
 | Height    | Name          | Version                                                                     |
 |      ---: | :---          | :---                                                                        |
+| 35324555  | hibiscus      | [v1.32.1](https://github.com/provenance-io/provenance/releases/tag/v1.32.1) |
 | 33930777  | geranium      | [v1.31.0](https://github.com/provenance-io/provenance/releases/tag/v1.31.0) |
 | 33094666  | forsythia     | [v1.30.0](https://github.com/provenance-io/provenance/releases/tag/v1.30.0) |
 | 31593666  | edelweiss     | [v1.29.0](https://github.com/provenance-io/provenance/releases/tag/v1.29.0) |
